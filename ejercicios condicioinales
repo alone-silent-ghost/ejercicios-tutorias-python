@@ -1,0 +1,85 @@
+1. Sistema de control de acceso biométrico
+Simula un sistema que verifica:
+
+- Huella digital válida (True/False)
+- Nivel de autorización (admin, empleado, visitante)
+- Hora de acceso (solo entre 6:00 y 20:00)
+Si la huella es válida y el nivel tiene permiso en ese horario, permite el acceso. Usa estructuras anidadas y validación de hora.
+
+
+2. Gestor de carga para estación solar
+Según la hora del día y el nivel de batería:
+
+- Si es entre 10:00 y 16:00 y hay sol (True), se permite carga rápida.
+- Si la batería está <20%, se activa carga de emergencia.
+- Si está >95%, se detiene la carga.
+Simula el comportamiento del sistema con condiciones múltiples.
+
+
+3. Evaluador de desempeño de sensores
+Dado un diccionario con sensores y sus valores, evalúa:
+
+- Si algún sensor está fuera de rango (ej. temperatura > 80°C, humedad < 20%)
+- Si hay más de 2 sensores críticos, activa alarma
+Usa condicionales con estructuras de datos.
+
+
+4. Simulador de semáforo inteligente
+El semáforo cambia de estado según:
+
+- Detección de vehículos (True/False)
+- Hora pico (7–9 AM, 5–7 PM)
+- Presencia de peatones
+Determina si el semáforo debe priorizar vehículos o peatones. Usa condicionales anidados y lógica de prioridad.
+
+
+5. Sistema de validación de firmware
+Verifica si una versión de firmware es válida:
+
+- Debe tener formato X.Y.Z (ej. 1.2.3)
+- X debe ser ≥ 1, Y y Z ≥ 0
+- Si Z es impar, requiere revisión manual
+Incluye validación de formato y condiciones numéricas.
+
+
+6. Gestor de turnos en laboratorio clínico
+Asigna prioridad según:
+
+- Edad
+- Tipo de examen (urgente, normal, control)
+- Hora de llegada
+Calcula prioridad como alta, media, baja con justificación.  Usa condicionales con ponderación.
+
+
+7. Simulador de sistema de climatización
+Según temperatura, humedad y modo (auto, manual):
+
+- En modo auto, activa aire si temperatura > 28°C y humedad > 60%
+- En modo manual, permite al usuario decidir pero advierte si condiciones son extremas
+Simula el comportamiento con lógica condicional y validación de entrada.
+
+
+8. Control de calidad en línea de producción
+Evalúa lote de productos:
+
+- Cada producto tiene peso, color y estado (ok, defectuoso)
+- Si más del 10% son defectuosos o fuera de rango, rechaza el lote
+Usa listas, conteo y condicionales para tomar decisiones.
+
+
+9. Sistema de recomendación de mantenimiento
+Según horas de uso, tipo de máquina y última revisión:
+
+- Si han pasado >500 horas sin revisión, recomienda mantenimiento
+- Si es tipo crítico y supera 300 horas, alerta inmediata
+Simula recomendaciones con condicionales y estructuras de datos.
+
+
+10. Simulador de control de tráfico aéreo
+Verifica si un avión puede aterrizar:
+
+- Pista libre (True)
+- Clima favorable (True)
+- Nivel de combustible > 20%
+- Prioridad de emergencia (True)
+Si hay emergencia, aterriza sin importar condiciones. Si no, evalúa todas. Usa condicionales con lógica de excepción.
