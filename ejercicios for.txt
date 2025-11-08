@@ -1,0 +1,20 @@
+1. Imprimir los primeros 10 múltiplos de 7
+
+2. Calcular la suma de los cuadrados del 1 al 20
+
+3. Mostrar los números impares entre 50 y 70
+
+4. Generar una pirámide de asteriscos de altura 5
+
+5. Contar cuántos números entre 100 y 200 son divisibles por 3 y por 5
+
+6. Verificar si un número es primo (ejemplo: 29)
+
+7. Mostrar los dígitos de un número (ejemplo: 12345)
+
+8. Calcular el producto de los números pares entre 2 y 10
+
+9. Contar cuántas vocales hay en una palabra (ejemplo: "automovil")
+
+10. Eliminar los espacios de una frase sin usar listas
+
